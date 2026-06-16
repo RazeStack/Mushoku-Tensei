@@ -1,8 +1,7 @@
-/* Общие настройки для всего экрана */
 body {
     margin: 0;
     padding: 0;
-    background-color: #0d0e12; /* Глубокий темный фон */
+    background-color: #0b0c10;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #ffffff;
     display: flex;
@@ -11,7 +10,6 @@ body {
     min-height: 100vh;
 }
 
-/* Контейнер хаба */
 .hub-container {
     text-align: center;
     max-width: 1200px;
@@ -23,18 +21,17 @@ body {
     margin-bottom: 10px;
     text-transform: uppercase;
     letter-spacing: 2px;
-    background: linear-gradient(45deg, #5ce1e6, #00c9a7); /* Красивый градиент */
+    background: linear-gradient(90deg, #94a3b8 0%, #ffffff 50%, #94a3b8 100%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .hub-subtitle {
-    color: #8a8f98;
+    color: #94a3b8;
     margin-bottom: 40px;
 }
 
-/* Сетка для карточек (Grid) */
 .characters-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -42,7 +39,6 @@ body {
     width: 100%;
 }
 
-/* Общий стиль карточки-ссылки */
 .char-card {
     text-decoration: none;
     color: white;
@@ -58,22 +54,39 @@ body {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Эффект при наведении мышки */
 .char-card:hover {
-    transform: translateY(-10px); /* Карточка плавно приподнимается */
-    box-shadow: 0 15px 30px rgba(92, 225, 230, 0.3);
+    transform: translateY(-10px);
 }
 
-/* Картинка-заглушка для Сильфи (пока можешь использовать её фотку) */
+.char-card.sylphiette:hover {
+    box-shadow: 0 15px 30px rgba(0, 255, 0, 0.4);
+}
+
+.char-card.roxy:hover {
+    box-shadow: 0 15px 35px 5px rgba(157, 78, 221, 0.5);
+}
+
+.char-card.eris:hover {
+    box-shadow: 0 15px 35px 5px rgba(255, 46, 76, 0.5);
+}
+
+.char-card.rudius:hover {
+    box-shadow: 0 15px 35px 5px rgba(245, 158, 11, 0.5);
+}
+
 .sylphiette {
-    /* Можешь заменить на путь к фотке, например: Sylphiette/PhotoCards/sylphi-main.jpg */
     background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Sylphiette/PhotoCards/sylphi-main.jpg');
 }
 
-/* Стили для закрытых карточек Рокси и Эрис */
-.roxy { background-color: #1a1c23; }
-.eris { background-color: #1a1c23; }
-.rudius { background-color: #1a1c23; }
+.roxy { 
+    background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Roxy/PhotoCards/roxy-main.jpg');
+}
+.eris { 
+    background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Eris/PhotoCards/eris-main.jpg');
+}
+.rudius { 
+    background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Rudius/PhotoCards/rudius-main.jpg');
+}
 
 .locked {
     opacity: 0.5;
@@ -84,7 +97,6 @@ body {
     box-shadow: none;
 }
 
-/* Блок с текстом внутри карточки */
 .char-info {
     padding: 20px;
     width: 100%;
@@ -99,6 +111,6 @@ body {
 
 .char-info p {
     margin: 0;
-    color: #00c9a7;
+    color: #94a3b8;
     font-size: 0.9rem;
 }
