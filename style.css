@@ -73,6 +73,7 @@ body {
 /* Стили для закрытых карточек Рокси и Эрис */
 .roxy { background-color: #1a1c23; }
 .eris { background-color: #1a1c23; }
+.rudius { background-color: #1a1c23; }
 
 .locked {
     opacity: 0.5;
