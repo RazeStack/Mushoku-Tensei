@@ -1,0 +1,103 @@
+/* Общие настройки для всего экрана */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0e12; /* Глубокий темный фон */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Контейнер хаба */
+.hub-container {
+    text-align: center;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.hub-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(45deg, #5ce1e6, #00c9a7); /* Красивый градиент */
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hub-subtitle {
+    color: #8a8f98;
+    margin-bottom: 40px;
+}
+
+/* Сетка для карточек (Grid) */
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+/* Общий стиль карточки-ссылки */
+.char-card {
+    text-decoration: none;
+    color: white;
+    height: 400px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Эффект при наведении мышки */
+.char-card:hover {
+    transform: translateY(-10px); /* Карточка плавно приподнимается */
+    box-shadow: 0 15px 30px rgba(92, 225, 230, 0.3);
+}
+
+/* Картинка-заглушка для Сильфи (пока можешь использовать её фотку) */
+.sylphiette {
+    /* Можешь заменить на путь к фотке, например: Sylphiette/PhotoCards/sylphi-main.jpg */
+    background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Sylphiette/PhotoCards/sylphi-main.jpg');
+}
+
+/* Стили для закрытых карточек Рокси и Эрис */
+.roxy { background-color: #1a1c23; }
+.eris { background-color: #1a1c23; }
+
+.locked {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.locked:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Блок с текстом внутри карточки */
+.char-info {
+    padding: 20px;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 30%, rgba(0, 0, 0, 0));
+    text-align: left;
+}
+
+.char-info h2 {
+    margin: 0 0 5px 0;
+    font-size: 1.5rem;
+}
+
+.char-info p {
+    margin: 0;
+    color: #00c9a7;
+    font-size: 0.9rem;
+}
