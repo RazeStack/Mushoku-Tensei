@@ -1,6 +1,11 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
     background-color: #0b0c10;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #ffffff;
@@ -104,4 +109,33 @@ body {
     margin: 0;
     color: #94a3b8;
     font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+    .hub-container {
+        padding: 16px;
+    }
+
+    .hub-title {
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+    }
+
+    .hub-subtitle {
+        margin-bottom: 24px;
+        font-size: 0.9rem;
+    }
+
+    .characters-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .char-card {
+        height: 220px;
+    }
+
+    .char-info h2 {
+        font-size: 1.2rem;
+    }
 }

@@ -3,14 +3,24 @@
     --accent-rgb: 0, 255, 136;
 }
 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 *:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
     background-color: #0b0c10;
     color: #dadada;
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -299,19 +309,88 @@ blockquote {
 }
 
 @media (max-width: 640px) {
-    .neon-text {
-        font-size: 2.1rem;
+    .wrapper {
+        padding: 16px;
     }
-    .text-side {
-        padding: 28px;
+
+    .page-header {
+        padding: 16px;
     }
+
+    .text-side,
     .image-side {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .text-side {
+        padding: 24px 20px;
+    }
+
+    .image-side {
+        max-height: 260px;
         border-radius: 0 0 12px 12px;
     }
-    .bio-collapse.open {
-        padding: 24px;
+
+    .neon-text {
+        font-size: 2rem;
     }
+
+    .short-desc {
+        font-size: 0.95rem;
+    }
+
+    .bio-collapse.open {
+        padding: 24px 20px;
+    }
+
+    .info-section {
+        margin-top: 40px;
+    }
+
     .section-title {
         font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+
+    .skills-grid {
+        gap: 16px;
+    }
+
+    .skill-box {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .facts-grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 14px;
+    }
+
+    .flip-card {
+        height: auto;
+    }
+
+    .flip-card-back {
+        font-size: 0.9rem;
+        padding: 14px;
+    }
+
+    .split-grid {
+        gap: 24px;
+    }
+
+    blockquote {
+        font-size: 1.05rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .neon-text {
+        font-size: 1.6rem;
+    }
+
+    .facts-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     }
 }
