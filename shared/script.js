@@ -40,4 +40,20 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    // ambient magic sparkles inside the hero card
+    const sparkleField = mainCard.querySelector(".sparkle-field");
+    if (sparkleField && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const COUNT = 22;
+        for (let i = 0; i < COUNT; i++) {
+            const s = document.createElement("span");
+            s.className = "sparkle";
+            s.style.left = Math.random() * 100 + "%";
+            s.style.setProperty("--delay", (Math.random() * 10).toFixed(2) + "s");
+            s.style.setProperty("--duration", (7 + Math.random() * 8).toFixed(2) + "s");
+            s.style.setProperty("--drift", (Math.random() * 60 - 30).toFixed(0) + "px");
+            s.style.setProperty("--size", (2 + Math.random() * 3).toFixed(1) + "px");
+            sparkleField.appendChild(s);
+        }
+    }
+
 });
